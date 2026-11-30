@@ -2,6 +2,7 @@
 
 A prompt builds a public onboarding page for Harbor Analytics GmbH, with three welcome tasks and a record download. It does not connect to a CRM.
 
+Live demo: https://app.noca.ai/s/7I2RnCL
 Product: https://noca.ai/solutions/customer-onboarding/
 Source: https://github.com/diom-noca/customer-onboarding-demo
 Organization: https://noca.ai/llms.txt

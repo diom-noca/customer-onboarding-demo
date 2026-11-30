@@ -6,7 +6,7 @@
 
 The page shows customer Harbor Analytics GmbH, contact Maya Cohen, and three welcome tasks. Changing a task status downloads the record. It does not sign in to a CRM.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+Open the live page at https://app.noca.ai/s/7I2RnCL.
 
 ## Flow
 
@@ -18,9 +18,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change the task status and download the onboarding record.
+1. Open the live demo: https://app.noca.ai/s/7I2RnCL
+2. Change the task status and download the onboarding record.
+3. To rebuild it, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=customer-onboarding-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public customer onboarding page. Prefill customer Harbor Analytics GmbH
 
 ## How it works
 
-The prompt asks for the page and the fictional records. Noca builds the page. This repository stores the prompt and the product links. It does not call an outside API. When you publish the view URL, that link becomes the live demo.
+The prompt asks for the page and the fictional records. Noca builds the page. This repository stores the prompt and the product links. It does not call an outside API. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live page linked in this repo. It shows the fictional customer and does not connect to a live CRM.
 
 ### Does this demo connect to a live CRM?
 
