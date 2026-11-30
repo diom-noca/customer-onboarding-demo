@@ -1,4 +1,4 @@
-# Build a fictional customer onboarding page
+# Customer onboarding: complete welcome tasks and download the record
 
 [Customer onboarding automation](https://noca.ai/solutions/customer-onboarding/) is the Noca solution this demo belongs to. This repository holds a short prompt for a public page with fictional data. It does not connect to a live system.
 

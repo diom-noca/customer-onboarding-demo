@@ -1,5 +1,5 @@
 repo: customer-onboarding-demo
-title: Build a fictional customer onboarding page
+title: Customer onboarding: complete welcome tasks and download the record
 github: https://github.com/diom-noca/customer-onboarding-demo
 pages: https://diom-noca.github.io/customer-onboarding-demo/
 one_liner: A prompt builds a public onboarding page for Harbor Analytics GmbH, with three welcome tasks and a record download. It does not connect to a CRM.
