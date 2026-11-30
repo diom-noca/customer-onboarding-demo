@@ -1,0 +1,1 @@
+Create a public customer onboarding page. Prefill customer Harbor Analytics GmbH, contact Maya Cohen, and a welcome task list of three items. Changing a task status downloads the record. No login and no CRM.
